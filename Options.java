@@ -1,0 +1,1 @@
+package net.minecraft.client; public class Options { public OptionInstance sensitivity(){return null;} public OptionInstance invertYMouse(){return null;} }

@@ -1,0 +1,1 @@
+package net.minecraft.server.level; public class ServerPlayer extends net.minecraft.world.entity.player.Player { public boolean isSpectator(){return false;} public boolean isAlive(){return true;} public java.util.UUID getUUID(){return null;} public net.minecraft.world.entity.Entity getVehicle(){return null;} public net.minecraft.world.level.Level level(){return null;} }

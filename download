@@ -1,0 +1,11 @@
+build/
+libs/
+*.jar
+*.class
+*.log
+config/
+run/
+.idea/
+.vscode/
+__pycache__/
+.DS_Store

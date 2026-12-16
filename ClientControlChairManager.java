@@ -1,0 +1,1 @@
+package com.verr1.synaxis.foundation.input; public class ClientControlChairManager { public static boolean shouldCancelMouseTurn(){return true;} public static boolean hasActiveChair(){return true;} public static boolean isInputCaptured(){return true;} }

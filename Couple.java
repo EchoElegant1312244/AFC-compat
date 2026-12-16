@@ -1,0 +1,1 @@
+package net.createmod.catnip.data; public class Couple {  }

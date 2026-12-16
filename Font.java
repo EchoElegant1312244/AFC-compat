@@ -1,0 +1,1 @@
+package net.minecraft.client.gui; public class Font { public String plainSubstrByWidth(String s,int n){return s;} }

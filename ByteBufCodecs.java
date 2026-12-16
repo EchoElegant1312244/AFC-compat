@@ -1,0 +1,1 @@
+package net.minecraft.network.codec; public interface ByteBufCodecs { StreamCodec<Object,Long> VAR_LONG=null; }

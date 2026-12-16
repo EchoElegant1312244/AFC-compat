@@ -1,0 +1,1 @@
+package com.hooya.stabilizedturret.client; public class ClientAimState {public static boolean isSeatedAtBoundController(){return true;} public static boolean isPodView(){return true;} public static boolean turnStableFirstPerson(net.minecraft.client.player.LocalPlayer p,double a,double b){return true;} }

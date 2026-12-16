@@ -1,0 +1,1 @@
+package net.minecraft.network.codec; public interface StreamCodec<B,V> { default <O> StreamCodec<B,O> map(java.util.function.Function<? super V,? extends O> a,java.util.function.Function<? super O,? extends V> b){return null;} }

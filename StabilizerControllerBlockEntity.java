@@ -1,0 +1,1 @@
+package com.hooya.stabilizedturret.content.controller; public class StabilizerControllerBlockEntity { WirelessPulseReceiver receiverForChannel(int i){return null;} public net.minecraft.core.BlockPos getBlockPos(){return null;} }

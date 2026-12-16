@@ -1,0 +1,1 @@
+{"required": true, "minVersion": "0.8", "package": "dev.afc.compat.mixin", "compatibilityLevel": "JAVA_21", "client": ["AllowedMixin", "ChairCameraMixin", "ChairMenuMixin", "ChairPodMixin", "ChairRadarMixin", "OptionsMixin"], "injectors": {"defaultRequire": 1}}

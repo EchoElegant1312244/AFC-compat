@@ -1,0 +1,1 @@
+package net.minecraft.client.gui; public class GuiGraphics { public void fill(int a,int b,int c,int d,int e){} public int drawString(Font f,String s,int x,int y,int color,boolean shadow){return 0;} }
